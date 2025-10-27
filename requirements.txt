@@ -1,0 +1,7 @@
+streamlit>=1.38
+requests>=2.32
+python-dotenv>=1.0
+streamlit
+requests
+python-dotenv
+google-generativeai
